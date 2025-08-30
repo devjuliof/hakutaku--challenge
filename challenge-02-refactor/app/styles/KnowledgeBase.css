@@ -1,0 +1,43 @@
+/* Estilos principais do KnowledgeBase */
+.knowledge-base {
+	padding: 20px;
+	font-family: Arial, sans-serif;
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+.loading {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	font-family: Arial, sans-serif;
+}
+
+.results-count {
+	margin-bottom: 20px;
+}
+
+.results-count strong {
+	font-weight: bold;
+}
+
+.documents-grid {
+	display: grid;
+	gap: 20px;
+	grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+}
+
+.no-results {
+	text-align: center;
+	padding: 40px;
+	color: #666;
+}
+
+.no-results h3 {
+	margin-bottom: 10px;
+}
+
+.no-results p {
+	margin: 0;
+}
